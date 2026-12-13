@@ -7,11 +7,11 @@ public class VarToINTMD {
     public VarToINTMD(String protocol) {
         
     }
-    public String interpretVar(String stExp) {
-        return "NULL";
-    }
 
-    public static void main(String[] args) {
-        VarToINTMD look = new VarToINTMD();
+
+    public static void main(String[] args) { 
+        VarProtocol intmd = new VarProtocol();
+        VarProtocol python = new VarProtocol("Python", "name assign value", true, new String[]{"int", "float"});
+        System.out.println(python.convertInitVar("String x = \"Hello, World!\";", intmd));
     }
 }
