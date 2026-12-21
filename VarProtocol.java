@@ -67,4 +67,12 @@ public class VarProtocol {
         }
         return output.trim();
     }
+
+    public static String[] tokenize(String expression) {
+        String[] charList = expression.trim().split("");
+        for (String chr : charList) {
+            
+        }
+        return null;
+    }
 }
