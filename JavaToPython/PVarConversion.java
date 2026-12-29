@@ -2,7 +2,7 @@ package JavaToPython;
 
 public class PVarConversion {
     public static String convertPVar(String expression) {
-        String type = VarTypeDetect.detectVarType(expression);
+        String type = Helper.detectVarType(expression);
         String output = "";
         switch (type) {
             case "B":
@@ -20,7 +20,7 @@ public class PVarConversion {
         return output;
     }
     public static void main(String[] args) {
-        String javaExpression = "public static boolean sampleVariable = true;";
+        String javaExpression = "String type = VarTypeDetect.detectVarType(expression);";
         String pythonExpression = convertPVar(javaExpression);
         System.out.println("Python Expression: " + pythonExpression);
     }
