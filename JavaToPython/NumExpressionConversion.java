@@ -47,6 +47,5 @@ public class NumExpressionConversion {
             } else {type = "d";}
             }
             return "";
-        }
     }
 }
